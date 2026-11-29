@@ -1,0 +1,40 @@
+# IT 140 Module Three Assignment
+# Paycheck Calculator Pseudocode Template
+#
+# Replace every TODO prompt with your own pseudocode.
+# Keep this file in .pseudo format for submission.
+#
+# Your finished pseudocode should represent the same logic as your flowchart.
+# Use clear indentation and ALLCAPS pseudocode keywords, such as GET (input),
+# PUT (output), LET (assignment), IF, ELSE, and ENDIF where they fit your design.
+
+START paycheck_calculator
+
+     # Input Section
+    PUT "Enter employee's name: "
+    GET employee_name
+
+    PUT "Enter hourly pay rate: "
+    GET hourly_rate
+
+    PUT "Enter number of hours worked this week: "
+    GET hours_worked required program input.
+
+    IF hours_worked > 40 THEN
+        LET overtime_hours = hours_worked - 40
+        LET regular_pay = 40 * hourly_rate
+     ELSE
+        LET overtime_pay = overtime_hours * hourly_rate * 1.5
+        LET total_pay = regular_pay + overtime_pay
+
+    PUT "Total pay for " + employee_name + " is: $" + total_pay
+
+END paycheck_calculator
+        LET total_pay = hours_worked * hourly_rate
+
+
+END paycheck_calculator
+
+
+# === References ===
+# TODO: List outside sources or assistance you actually used, or delete this line.
